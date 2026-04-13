@@ -1,6 +1,6 @@
 # Group Report — Lab Day 08: RAG Pipeline
 
-**Tên nhóm:** Nhóm 66  
+**Tên nhóm:** Nhóm 63  
 **Thành viên:**
 - 2A202600500 - Trịnh Kế Tiến (Tech Lead)
 - 2A202600364 - Đoàn Thư Ánh (Retrieval Owner)
