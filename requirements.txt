@@ -1,27 +1,24 @@
-# Day 08 Lab — RAG Pipeline
-# Cài đặt: pip install -r requirements.txt
+# Lab 08 RAG Pipeline
+# Requirements for Sprint 1-4
 
-# === Core ===
+# Core
 python-dotenv>=1.0.0
 
-# === LLM Providers (chọn ít nhất một) ===
-openai>=1.0.0                    # Option A: OpenAI API
-google-generativeai>=0.5.0       # Option B: Google Gemini
+# LLM Providers (choose at least one)
+openai>=1.0.0
+google-generativeai>=0.5.0
 
-# === Vector Store ===
-chromadb>=0.5.0                  # Vector database (local, không cần server)
+# Vector Store
+chromadb>=0.5.0
 
-# === Embeddings — chọn một trong hai ===
-# Option A: OpenAI Embeddings (dùng chung API key với LLM)
-# (đã có trong openai package)
+# Embeddings and NLP
+sentence-transformers>=2.7.0
 
-# Option B: Sentence Transformers (local, không cần API key)
-sentence-transformers>=2.7.0     # Model: paraphrase-multilingual-MiniLM-L12-v2
+# Sparse/Hybrid Retrieval
+rank-bm25>=0.2.2
 
-# === Sprint 3: Sparse/Hybrid Retrieval ===
-rank-bm25>=0.2.2                 # BM25 keyword search
+# Utils
+requests>=2.28.0
 
-# === Sprint 3: Rerank ===
-# sentence-transformers đã bao gồm CrossEncoder
-
-# === Utils ===
+# Optional: Web UI
+flask>=2.0.0
